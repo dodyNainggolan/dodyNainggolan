@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Dody 👋
 
-<!--
-**dodyNainggolan/dodyNainggolan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend Engineer** focused on building reliable, scalable, and well-tested APIs. Currently sharpening my skills in Python, relational databases, and backend architecture.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+- **Languages:** Python, JavaScript, SQL
+- **Backend & API:** FastAPI, RESTful API, OpenAPI/Swagger
+- **Database:** PostgreSQL, SQLite, SQLAlchemy
+- **Tools & Workflow:** Git, GitHub, Docker, Postman
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **E-Commerce API** | Backend REST API untuk manajemen produk, autentikasi user, dan transaksi e-commerce dengan dokumentasi Swagger. | Python, FastAPI, SQLAlchemy | [Repo](https://github.com/dodyngln/ecommerce-api) |
+
+---
+
+### 📫 Connect with Me
+- **Portfolio Hub:** --
+- **LinkedIn:** [linkedin.com/in/dody-nainggolan](https://www.linkedin.com/in/dody-nainggolan/)
+- **Email:** emailkamu@example.com
