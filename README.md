@@ -23,4 +23,4 @@
 ### 📫 Connect with Me
 - **Portfolio Hub:** [https://dodynainggolan.pages.dev](https://dodynainggolan.pages.dev)
 - **LinkedIn:** [linkedin.com/in/dody-nainggolan](https://www.linkedin.com/in/dody-nainggolan/)
-- **Email:** emailkamu@example.com
+- **Email:** [dodynainggolan353@gmail.com](mailto:dodynainggolan353@gmail.com)
