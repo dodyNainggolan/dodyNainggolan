@@ -17,7 +17,7 @@
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **E-Commerce API** | Backend REST API untuk manajemen produk, autentikasi user, dan transaksi e-commerce dengan dokumentasi Swagger. | Python, FastAPI, SQLAlchemy | [Live Demo](https://ecommerce-api-nine-sooty.vercel.app/docs) · [Repo](https://github.com/dodyngln/ecommerce-api) |
-| **URL Shortener API** | Backend REST API untuk memperpendek URL, melakukan redirect, dan melacak statistik klik secara efisien. | Python, FastAPI, PostgreSQL | [Live Demo](https://url-shortener-api-bay.vercel.app/docs) · [Repo](https://github.com/dodyngln/url-shortener-api) |
+| **URL Shortener API** | Backend REST API untuk memperpendek URL, melakukan redirect, dan melacak statistik klik secara efisien. | Python, FastAPI, PostgreSQL | [Live Demo](https://url-shortener-api-bay.vercel.app/docs) · [Repo](https://github.com/dodyNainggolan/url-shortener-api) |
 
 ---
 
